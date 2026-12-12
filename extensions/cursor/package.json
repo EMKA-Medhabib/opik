@@ -145,7 +145,7 @@
   },
   "dependencies": {
     "@sentry/node": "^10.38.0",
-    "glob": "^11.1.0",
+    "glob": "^14.0.6",
     "node-fetch": "^3.3.2",
     "opik": "^1.10.9",
     "uuid": "^11.0.3"
